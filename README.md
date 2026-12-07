@@ -139,4 +139,4 @@ research): [BfDI "Handreichung KI", 22 December 2025](https://www.bfdi.bund.de/S
 - [awesome-private-ai](https://github.com/tdi/awesome-private-ai) - Broader private/on-prem AI tooling (fine-tuning, quantization, agents); no GDPR/EU-hosting framing.
 - [awesome-self-hosted-ai](https://github.com/frechdi/awesome-self-hosted-ai) - Similar self-hosted-AI scope with VPS-provider benchmarks; no systematic GDPR/EU framing.
 - [awesome-llm-services](https://github.com/av/awesome-llm-services) - Narrower list focused specifically on self-hostable LLM inference services.
-- [awesome-gdpr](https://github.com/erichard/awesome-gdpr) - Curated GDPR-compliant SaaS tools for websites; general-purpose, not AI or self-hosting specific.
+- [awesome-gdpr](https://github.com/erichard/awesome-gdpr) - ⚠️ Unmaintained: last commit 2020-05-28, so the tools it lists may have changed their terms since. Curated GDPR-compliant SaaS tools for websites; general-purpose, not AI or self-hosting specific. Listed for historical reasons only.
