@@ -55,6 +55,7 @@ substitute for advice from a lawyer or your local Datenschutzbeauftragte(r).
 
 - [n8n](https://github.com/n8n-io/n8n) - 400+ integrations, visual workflow builder, strong AI-agent nodes. ⚠️ Licensed under the Sustainable Use License (source-available, not OSI-approved): free to self-host for internal/non-commercial use, but reselling it as a hosted service to third-party customers is explicitly not covered and requires a commercial Enterprise license.
 - [Node-RED](https://github.com/node-red/node-red) - Apache-2.0, fully permissive flow-based automation tool. Weaker SaaS/CRM integration library than n8n, but a good fit if your automation leans toward devices, MQTT, or simple internal glue logic with zero licensing caveats.
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Self-hosted workspace where AI agents work from your business records, files and workflows and propose changes that a person approves. Runs on Docker Compose (PostgreSQL, Temporal) and works with Ollama, LM Studio or your own provider keys. ⚠️ AGPL-3.0 (copyleft), and still a research preview first released in October 2026.
 
 ## Document Processing & OCR
 
