@@ -76,6 +76,7 @@ substitute for advice from a lawyer or your local Datenschutzbeauftragte(r).
 
 ## Infrastructure & Deployment Templates
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway and token relay written in Go (Kratos) and React. It provides OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
 - [Coolify](https://github.com/coollabsio/coolify) - Apache-2.0 self-hosted PaaS with 280+ one-click service templates (including several tools on this list). Installs on a single Hetzner CAX11/CCX13 box in minutes and gives you a dashboard for deploys, backups, and SSL instead of hand-rolled Compose files.
 - [Dokploy](https://github.com/Dokploy/dokploy) - ⚠️ Open-core, dual-licensed (open-source core + a separate proprietary license file for enterprise features), and still pre-1.0. Lighter-weight than Coolify (lower idle RAM, Docker Swarm + Traefik under the hood) if you want the simplest possible one-app-per-VPS setup.
 - [terraform-provider-hcloud](https://github.com/hetznercloud/terraform-provider-hcloud) - MPL-2.0 official Hetzner Cloud Terraform provider — reproducible, version-controlled VPS provisioning instead of manually clicking through the Hetzner console.
