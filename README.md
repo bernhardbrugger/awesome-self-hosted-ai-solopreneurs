@@ -35,7 +35,7 @@ substitute for advice from a lawyer or your local Datenschutzbeauftragte(r).
 
 ## Chat & Interface Layer
 
-- [LibreChat](https://github.com/danny-avila/LibreChat) - Self-hosted, multi-provider ChatGPT-style interface with Agents, MCP support, and secure multi-user auth built in. MIT-licensed, no subscription gates.
+- [LibreChat](https://github.com/LibreChat-AI/LibreChat) - Self-hosted, multi-provider ChatGPT-style interface with Agents, MCP support, and secure multi-user auth built in. MIT-licensed, no subscription gates.
 - [Open WebUI](https://github.com/open-webui/open-webui) - Polished, fast-moving self-hosted chat UI for Ollama and any OpenAI-compatible backend. ⚠️ Since v0.6.6 the license adds a branding-retention clause for deployments with 50+ aggregate users; solopreneur-scale internal use is unaffected and may fully rebrand.
 
 ## Inference Engines (Model Serving)
