@@ -55,6 +55,7 @@ substitute for advice from a lawyer or your local Datenschutzbeauftragte(r).
 
 - [n8n](https://github.com/n8n-io/n8n) - 400+ integrations, visual workflow builder, strong AI-agent nodes. ⚠️ Licensed under the Sustainable Use License (source-available, not OSI-approved): free to self-host for internal/non-commercial use, but reselling it as a hosted service to third-party customers is explicitly not covered and requires a commercial Enterprise license.
 - [Node-RED](https://github.com/node-red/node-red) - Apache-2.0, fully permissive flow-based automation tool. Weaker SaaS/CRM integration library than n8n, but a good fit if your automation leans toward devices, MQTT, or simple internal glue logic with zero licensing caveats.
+- [ProPR](https://github.com/integry/propr) - Apache-2.0 software factory for GitHub: run coding agents in parallel on a self-hosted Docker machine, with a worktree per task and a pull request for review. ⚠️ Agent requests can send task context to the AI provider you configure; self-hosting ProPR does not make model calls local.
 
 ## Document Processing & OCR
 
