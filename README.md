@@ -35,7 +35,7 @@ substitute for advice from a lawyer or your local Datenschutzbeauftragte(r).
 
 ## Chat & Interface Layer
 
-- [LibreChat](https://github.com/danny-avila/LibreChat) - Self-hosted, multi-provider ChatGPT-style interface with Agents, MCP support, and secure multi-user auth built in. MIT-licensed, no subscription gates.
+- [LibreChat](https://github.com/LibreChat-AI/LibreChat) - Self-hosted, multi-provider ChatGPT-style interface with Agents, MCP support, and secure multi-user auth built in. MIT-licensed, no subscription gates.
 - [Open WebUI](https://github.com/open-webui/open-webui) - Polished, fast-moving self-hosted chat UI for Ollama and any OpenAI-compatible backend. ⚠️ Since v0.6.6 the license adds a branding-retention clause for deployments with 50+ aggregate users; solopreneur-scale internal use is unaffected and may fully rebrand.
 
 ## Inference Engines (Model Serving)
@@ -43,7 +43,7 @@ substitute for advice from a lawyer or your local Datenschutzbeauftragte(r).
 - [Ollama](https://github.com/ollama/ollama) - The easiest way to run open-weight models locally; MIT-licensed, no telemetry of prompt content when run locally. ⚠️ Binds to all interfaces with no auth by default — a January 2026 internet scan found 175,000+ publicly reachable Ollama instances. Never expose port 11434 directly; put it behind a reverse proxy with authentication (see Auth & Access Management below).
 - [vLLM](https://github.com/vllm-project/vllm) - High-throughput, OpenAI-API-compatible serving engine, Apache-2.0. The default choice once you have a GPU box and need real concurrency instead of single-user local inference.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) - MIT-licensed, dependency-light C/C++ inference engine that runs quantized models on CPU-only VPS instances — the pragmatic option when a GPU box isn't in the budget yet.
-- [Hugging Face Text Generation Inference (TGI)](https://github.com/huggingface/text-generation-inference) - ⚠️ Versions ≥1.0 ship under the HFOIL 1.0 license (not OSI-approved; reselling as a hosted service needs a license grant from Hugging Face), and the project entered maintenance mode on 2025-12-11. Hugging Face itself now recommends vLLM or SGLang for new deployments — listed here only for teams already running it.
+- [Hugging Face Text Generation Inference (TGI)](https://github.com/huggingface/text-generation-inference) - ⚠️ Unmaintained: it entered maintenance mode on 2025-12-11 and the repository was archived (read-only) on 2026-03-21; Hugging Face itself recommends vLLM or SGLang for new deployments. Listed only for migration, for teams already running it. Apache-2.0 since v2.0 (April 2024); the v1.0–v1.4 releases were under the source-available HFOIL 1.0 license, so check which version you run.
 
 ## RAG & Vector Search
 
@@ -56,6 +56,7 @@ substitute for advice from a lawyer or your local Datenschutzbeauftragte(r).
 - [n8n](https://github.com/n8n-io/n8n) - 400+ integrations, visual workflow builder, strong AI-agent nodes. ⚠️ Licensed under the Sustainable Use License (source-available, not OSI-approved): free to self-host for internal/non-commercial use, but reselling it as a hosted service to third-party customers is explicitly not covered and requires a commercial Enterprise license.
 - [Node-RED](https://github.com/node-red/node-red) - Apache-2.0, fully permissive flow-based automation tool. Weaker SaaS/CRM integration library than n8n, but a good fit if your automation leans toward devices, MQTT, or simple internal glue logic with zero licensing caveats.
 - [Orbi](https://github.com/orbi-build/orbi) - AGPL-3.0 coding agent that takes a GitHub issue, does the work in your own repo, and opens the PR for review. Runs on a single VPS under systemd and works with local models (llama.cpp) or any OpenAI-compatible endpoint, so prompts and code never have to leave your own infrastructure. ⚠️ Young, solo-maintained project; self-hosting guide: <https://orbi.build/guides/self-hosted-coding-agent/>.
+- [ProPR](https://github.com/integry/propr) - Apache-2.0 software factory for GitHub: run coding agents in parallel on a self-hosted Docker machine, with a worktree per task and a pull request for review. ⚠️ Agent requests can send task context to the AI provider you configure; self-hosting ProPR does not make model calls local.
 
 ## Document Processing & OCR
 
@@ -140,4 +141,4 @@ research): [BfDI "Handreichung KI", 22 December 2025](https://www.bfdi.bund.de/S
 - [awesome-private-ai](https://github.com/tdi/awesome-private-ai) - Broader private/on-prem AI tooling (fine-tuning, quantization, agents); no GDPR/EU-hosting framing.
 - [awesome-self-hosted-ai](https://github.com/frechdi/awesome-self-hosted-ai) - Similar self-hosted-AI scope with VPS-provider benchmarks; no systematic GDPR/EU framing.
 - [awesome-llm-services](https://github.com/av/awesome-llm-services) - Narrower list focused specifically on self-hostable LLM inference services.
-- [awesome-gdpr](https://github.com/erichard/awesome-gdpr) - Curated GDPR-compliant SaaS tools for websites; general-purpose, not AI or self-hosting specific.
+- [awesome-gdpr](https://github.com/erichard/awesome-gdpr) - ⚠️ Unmaintained: last commit 2020-05-28, so the tools it lists may have changed their terms since. Curated GDPR-compliant SaaS tools for websites; general-purpose, not AI or self-hosting specific. Listed for historical reasons only.
